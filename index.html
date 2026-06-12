@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wikiroutes Clone - Autobús M-17 Trujillo</title>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+    
+    <!-- Material Icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <!-- Header -->
+    <header class="navbar">
+        <div class="navbar-left">
+            <span class="material-icons-round menu-btn">menu</span>
+            <div class="logo">wikiroutes<span>.info</span></div>
+            <a href="#" class="nav-link active">Planificador de rutas</a>
+            <a href="#" class="nav-link">Rutas</a>
+        </div>
+        <div class="navbar-right">
+            <a href="#" class="nav-link help">Ayuda</a>
+            <button class="btn-login">Iniciar sesión</button>
+            <div class="lang-selector">
+                <span class="material-icons-round">language</span>
+                <span>ES</span>
+                <span class="material-icons-round expand">expand_more</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="route-header">
+                <div class="route-type">
+                    <span class="material-icons-round icon">directions_bus</span>
+                    <span class="text">Autobús M-17</span>
+                </div>
+                <h1 class="route-title">Combi: A El Porvenir - La Esperanza</h1>
+                <div class="route-actions">
+                    <button class="action-btn"><span class="material-icons-round">swap_horiz</span> Inverso</button>
+                    <button class="action-btn"><span class="material-icons-round">share</span> Compartir</button>
+                </div>
+            </div>
+
+            <div class="route-stops-container">
+                <div class="timeline" id="stops-timeline">
+                    <!-- Stops will be injected by JS -->
+                </div>
+            </div>
+        </aside>
+
+        <!-- Map Container -->
+        <div id="map" class="map-container"></div>
+    </main>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    
+    <!-- Custom App JS -->
+    <script src="app.js"></script>
+</body>
+</html>
